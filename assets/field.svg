@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-label="Football field under stadium lights">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#111a20"/>
+      <stop offset="0.46" stop-color="#10261f"/>
+      <stop offset="1" stop-color="#0b3c27"/>
+    </linearGradient>
+    <radialGradient id="light" cx="50%" cy="0%" r="58%">
+      <stop offset="0" stop-color="#fff4bf" stop-opacity=".5"/>
+      <stop offset=".26" stop-color="#fff4bf" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#fff4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="turf" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="#0c4b2e"/>
+      <path d="M0 0h80M0 40h80M40 0v80" stroke="#2b7a4b" stroke-opacity=".16" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1800" height="1200" fill="url(#sky)"/>
+  <rect y="430" width="1800" height="770" fill="url(#turf)"/>
+  <g opacity=".72">
+    <rect x="165" y="515" width="1470" height="520" rx="6" fill="none" stroke="#f6f2d7" stroke-width="10"/>
+    <path d="M330 515v520M495 515v520M660 515v520M825 515v520M990 515v520M1155 515v520M1320 515v520M1485 515v520" stroke="#f6f2d7" stroke-width="6"/>
+    <path d="M165 775h1470" stroke="#f6f2d7" stroke-width="8"/>
+    <circle cx="900" cy="775" r="82" fill="none" stroke="#f6f2d7" stroke-width="6"/>
+  </g>
+  <g opacity=".82">
+    <circle cx="220" cy="220" r="64" fill="#fff4bf"/>
+    <circle cx="1580" cy="220" r="64" fill="#fff4bf"/>
+    <path d="M220 284 40 1200h480L220 284ZM1580 284l-300 916h480L1580 284Z" fill="url(#light)"/>
+  </g>
+  <path d="M0 0h1800v1200H0z" fill="#06110f" opacity=".28"/>
+</svg>

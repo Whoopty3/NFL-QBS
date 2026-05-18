@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QB Rank</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="QB Rank home">
+          <span class="brand-mark">QB</span>
+          <span>QB Rank</span>
+        </a>
+        <nav class="list-tabs" aria-label="Ranking lists">
+          <button class="tab active" type="button">Starting QBs</button>
+          <button class="tab" type="button" disabled>WRs next</button>
+          <button class="tab" type="button" disabled>Draft class next</button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="scoreboard" aria-labelledby="page-title">
+          <div class="scoreboard-copy">
+            <p class="eyebrow">Community Ballot</p>
+            <h1 id="page-title">Rank the NFL's starting quarterbacks.</h1>
+            <p class="lede">
+              Drag every QB into your 1-32 order, submit the ballot, and the consensus board recalculates instantly.
+            </p>
+          </div>
+          <div class="scoreboard-stats" aria-label="Ranking stats">
+            <div>
+              <strong id="ballotCount">0</strong>
+              <span>ballots</span>
+            </div>
+            <div>
+              <strong id="leaderName">-</strong>
+              <span>current No. 1</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="workspace" aria-label="Quarterback ranking workspace">
+          <aside class="panel consensus-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Live Board</p>
+                <h2>Consensus Ranking</h2>
+              </div>
+              <button class="ghost-button" id="resetVotes" type="button">Reset demo</button>
+            </div>
+            <ol class="consensus-list" id="consensusList"></ol>
+          </aside>
+
+          <section class="panel ballot-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Your Ballot</p>
+                <h2>Move players up or down</h2>
+              </div>
+              <div class="ballot-actions">
+                <button class="ghost-button" id="shuffleBallot" type="button">Shuffle</button>
+                <button class="primary-button" id="submitBallot" type="button">Submit ballot</button>
+              </div>
+            </div>
+            <div class="notice" id="notice" role="status" aria-live="polite">
+              Your browser stores this prototype's votes locally.
+            </div>
+            <ol class="ballot-list" id="ballotList" aria-label="Draggable quarterback ballot"></ol>
+          </section>
+        </section>
+
+        <section class="source-note" aria-label="Data source">
+          QB pool based on Pro Football Network depth charts updated May 17, 2026. These are projected/current depth-chart leaders and can be edited in <code>data/qbs.json</code>.
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
